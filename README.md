@@ -23,7 +23,7 @@
 ## ⚡ GitHub Activity Graph  
 <p align="center">
   <a href="https://github.com/andrew-ji-cupix">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=andrew-ji-cupix&theme=react-dark&hide_border=false" alt="andrew-ji-cupix's activity graph"/>
+    <img src="https://raw.githubusercontent.com/andrew-ji-cupix/andrew-ji-cupix/output/activity-graph.svg" alt="andrew-ji-cupix's activity graph"/>
   </a>
 </p>
 
